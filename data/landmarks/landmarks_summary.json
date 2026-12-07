@@ -1,0 +1,29 @@
+{
+  "images": 1362,
+  "found": 1346,
+  "not_found": 16,
+  "by_partition": {
+    "train": "883/893",
+    "val": "233/237",
+    "test": "230/232"
+  },
+  "not_found_by_label": {
+    "val/happy": 1,
+    "val/angry": 2,
+    "train/sad": 2,
+    "train/disgust": 1,
+    "train/angry": 3,
+    "test/angry": 1,
+    "val/disgust": 1,
+    "train/happy": 1,
+    "train/surprise": 3,
+    "test/surprise": 1
+  },
+  "model": "face_landmarker.task",
+  "mediapipe_version": "1.3.0",
+  "normalization": {
+    "center": "landmark 1 (punta de la nariz)",
+    "scale": "distancia 2D entre landmarks 33 y 263 (extremos externos de los ojos)",
+    "rotation": "ojos horizontales en el plano x-y"
+  }
+}

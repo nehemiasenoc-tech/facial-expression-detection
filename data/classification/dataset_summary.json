@@ -1,0 +1,63 @@
+{
+  "images": 62340,
+  "all": {
+    "train": {
+      "angry": 11311,
+      "disgust": 4399,
+      "fear": 5232,
+      "happy": 14280,
+      "neutral": 5760,
+      "sad": 12055,
+      "surprise": 8834
+    },
+    "val": {
+      "angry": 36,
+      "disgust": 24,
+      "fear": 31,
+      "happy": 37,
+      "neutral": 40,
+      "sad": 33,
+      "surprise": 36
+    },
+    "test": {
+      "angry": 37,
+      "disgust": 20,
+      "fear": 30,
+      "happy": 38,
+      "neutral": 40,
+      "sad": 31,
+      "surprise": 36
+    }
+  },
+  "reviewed_only": {
+    "train": {
+      "angry": 130,
+      "disgust": 92,
+      "fear": 118,
+      "happy": 125,
+      "neutral": 142,
+      "sad": 149,
+      "surprise": 137
+    },
+    "val": {
+      "angry": 36,
+      "disgust": 24,
+      "fear": 31,
+      "happy": 37,
+      "neutral": 40,
+      "sad": 33,
+      "surprise": 36
+    },
+    "test": {
+      "angry": 37,
+      "disgust": 20,
+      "fear": 30,
+      "happy": 38,
+      "neutral": 40,
+      "sad": 31,
+      "surprise": 36
+    }
+  },
+  "padded": 41678,
+  "upscaled_below_size": 8918
+}

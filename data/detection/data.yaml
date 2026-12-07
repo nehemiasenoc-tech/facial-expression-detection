@@ -1,0 +1,7 @@
+# Sin "path": Ultralytics toma como raíz la carpeta de este archivo,
+# sin importar desde dónde se ejecute el entrenamiento (Fedora o HPC).
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: face

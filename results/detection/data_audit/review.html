@@ -1,0 +1,150 @@
+<html><head><meta charset='utf-8'><title>Revisión de duplicados</title>
+<style>body{font-family:sans-serif;margin:20px}img{max-width:100%;border:1px solid #ccc}h3{margin-top:28px}</style></head><body>
+<h1>Revisión visual de duplicados (borrador)</h1>
+<p>Cajas rojas = etiquetas YOLO. Texto bajo cada imagen: [partición actual] → partición propuesta / acción. Regla: toda imagen con parientes va a train; val/test solo reciben imágenes sin parientes. Los candidatos SIN decisión se agrupan (van a train). Si un par NO está relacionado, anote <b>distinto</b> en data/review/review_decisions.csv (copia de review_decisions_template.csv) para liberarlo; también puede anotar <b>mismo</b> o <b>sesion</b>.</p>
+<h2>1. Candidatos para revisión</h2>
+<h3>C001 · orb_intermedio+nombre_generico · pHash=12 · ORB=12</h3><img src='review/C001.png'>
+<h3>C002 · orb_intermedio+nombre_generico · pHash=8 · ORB=18</h3><img src='review/C002.png'>
+<h3>C003 · orb_intermedio · pHash=20 · ORB=11</h3><img src='review/C003.png'>
+<h3>C004 · orb_intermedio+nombre_generico · pHash=12 · ORB=23</h3><img src='review/C004.png'>
+<h3>C005 · orb_intermedio+nombre_generico · pHash=12 · ORB=16</h3><img src='review/C005.png'>
+<h3>C006 · orb_intermedio+nombre_generico · pHash=10 · ORB=13</h3><img src='review/C006.png'>
+<h3>C007 · orb_intermedio · pHash=20 · ORB=11</h3><img src='review/C007.png'>
+<h3>C008 · orb_intermedio · pHash=14 · ORB=24</h3><img src='review/C008.png'>
+<h3>C009 · orb_intermedio · pHash=20 · ORB=12</h3><img src='review/C009.png'>
+<h3>C010 · orb_intermedio · pHash=10 · ORB=18</h3><img src='review/C010.png'>
+<h3>C011 · orb_intermedio · pHash=10 · ORB=11</h3><img src='review/C011.png'>
+<h3>C012 · orb_intermedio · pHash=8 · ORB=10</h3><img src='review/C012.png'>
+<h3>C013 · orb_intermedio · pHash=8 · ORB=10</h3><img src='review/C013.png'>
+<h3>C014 · orb_intermedio · pHash=14 · ORB=24</h3><img src='review/C014.png'>
+<h3>C015 · orb_intermedio · pHash=18 · ORB=20</h3><img src='review/C015.png'>
+<h3>C016 · orb_intermedio · pHash=12 · ORB=23</h3><img src='review/C016.png'>
+<h3>C017 · orb_intermedio · pHash=12 · ORB=16</h3><img src='review/C017.png'>
+<h3>C018 · orb_intermedio · pHash=14 · ORB=11</h3><img src='review/C018.png'>
+<h3>C019 · orb_intermedio · pHash=12 · ORB=17</h3><img src='review/C019.png'>
+<h3>C020 · orb_intermedio+nombre_generico · pHash=12 · ORB=14</h3><img src='review/C020.png'>
+<h3>C021 · orb_intermedio · pHash=16 · ORB=13</h3><img src='review/C021.png'>
+<h3>C022 · orb_intermedio+nombre_generico · pHash=14 · ORB=19</h3><img src='review/C022.png'>
+<h3>C023 · orb_intermedio · pHash=20 · ORB=12</h3><img src='review/C023.png'>
+<h3>C024 · orb_intermedio · pHash=18 · ORB=13</h3><img src='review/C024.png'>
+<h3>C025 · orb_intermedio · pHash=14 · ORB=20</h3><img src='review/C025.png'>
+<h3>C026 · orb_intermedio · pHash=18 · ORB=13</h3><img src='review/C026.png'>
+<h3>C027 · orb_intermedio · pHash=20 · ORB=11</h3><img src='review/C027.png'>
+<h3>C028 · orb_intermedio · pHash=10 · ORB=21</h3><img src='review/C028.png'>
+<h3>C029 · orb_intermedio · pHash=20 · ORB=18</h3><img src='review/C029.png'>
+<h3>C030 · orb_intermedio · pHash=18 · ORB=17</h3><img src='review/C030.png'>
+<h3>C031 · orb_intermedio+nombre_generico · pHash=8 · ORB=18</h3><img src='review/C031.png'>
+<h3>C032 · orb_intermedio+nombre_generico · pHash=8 · ORB=18</h3><img src='review/C032.png'>
+<h3>C033 · orb_intermedio · pHash=10 · ORB=20</h3><img src='review/C033.png'>
+<h3>C034 · orb_intermedio · pHash=20 · ORB=19</h3><img src='review/C034.png'>
+<h3>C035 · orb_intermedio · pHash=12 · ORB=16</h3><img src='review/C035.png'>
+<h3>C036 · orb_intermedio · pHash=10 · ORB=22</h3><img src='review/C036.png'>
+<h3>C037 · orb_intermedio+nombre_generico · pHash=12 · ORB=19</h3><img src='review/C037.png'>
+<h3>C038 · orb_intermedio+nombre_generico · pHash=12 · ORB=21</h3><img src='review/C038.png'>
+<h3>C039 · orb_intermedio+nombre_generico · pHash=12 · ORB=11</h3><img src='review/C039.png'>
+<h3>C040 · orb_intermedio · pHash=12 · ORB=22</h3><img src='review/C040.png'>
+<h3>C041 · orb_intermedio · pHash=10 · ORB=10</h3><img src='review/C041.png'>
+<h3>C042 · orb_intermedio · pHash=12 · ORB=18</h3><img src='review/C042.png'>
+<h3>C043 · orb_intermedio · pHash=8 · ORB=18</h3><img src='review/C043.png'>
+<h3>C044 · orb_intermedio · pHash=18 · ORB=15</h3><img src='review/C044.png'>
+<h3>C045 · orb_intermedio · pHash=18 · ORB=15</h3><img src='review/C045.png'>
+<h3>C046 · orb_intermedio+nombre_generico · pHash=8 · ORB=18</h3><img src='review/C046.png'>
+<h3>C047 · orb_intermedio+nombre_generico · pHash=10 · ORB=21</h3><img src='review/C047.png'>
+<h3>C048 · orb_intermedio+nombre_generico · pHash=8 · ORB=20</h3><img src='review/C048.png'>
+<h3>C049 · orb_intermedio · pHash=8 · ORB=11</h3><img src='review/C049.png'>
+<h3>C050 · orb_intermedio · pHash=20 · ORB=10</h3><img src='review/C050.png'>
+<h3>C051 · orb_intermedio · pHash=18 · ORB=24</h3><img src='review/C051.png'>
+<h2>2. Series de cámara (por defecto: misma sesión). Si no lo son, anote <b>distinto</b> en data/review/series_decisions.csv</h2>
+<h3>IMG_1024-1128 (8 imágenes)</h3><img src='review/S_IMG_1024-1128.png'>
+<h3>IMG_1640-1687 (21 imágenes)</h3><img src='review/S_IMG_1640-1687.png'>
+<h3>IMG_2475-2500 (21 imágenes)</h3><img src='review/S_IMG_2475-2500.png'>
+<h3>IMG_4132-4145 (2 imágenes)</h3><img src='review/S_IMG_4132-4145.png'>
+<h2>3. Grupos formados automáticamente (más de una imagen)</h2>
+<h3>G002 (21 imágenes)</h3><img src='review/G002.png'>
+<h3>G003 (2 imágenes)</h3><img src='review/G003.png'>
+<h3>G004 (4 imágenes)</h3><img src='review/G004.png'>
+<h3>G005 (2 imágenes)</h3><img src='review/G005.png'>
+<h3>G006 (2 imágenes)</h3><img src='review/G006.png'>
+<h3>G007 (3 imágenes)</h3><img src='review/G007.png'>
+<h3>G009 (2 imágenes)</h3><img src='review/G009.png'>
+<h3>G010 (2 imágenes)</h3><img src='review/G010.png'>
+<h3>G011 (3 imágenes)</h3><img src='review/G011.png'>
+<h3>G013 (4 imágenes)</h3><img src='review/G013.png'>
+<h3>G014 (4 imágenes)</h3><img src='review/G014.png'>
+<h3>G015 (3 imágenes)</h3><img src='review/G015.png'>
+<h3>G017 (2 imágenes)</h3><img src='review/G017.png'>
+<h3>G019 (2 imágenes)</h3><img src='review/G019.png'>
+<h3>G023 (8 imágenes)</h3><img src='review/G023.png'>
+<h3>G024 (2 imágenes)</h3><img src='review/G024.png'>
+<h3>G025 (2 imágenes)</h3><img src='review/G025.png'>
+<h3>G030 (2 imágenes)</h3><img src='review/G030.png'>
+<h3>G032 (2 imágenes)</h3><img src='review/G032.png'>
+<h3>G037 (2 imágenes)</h3><img src='review/G037.png'>
+<h3>G040 (21 imágenes)</h3><img src='review/G040.png'>
+<h3>G042 (2 imágenes)</h3><img src='review/G042.png'>
+<h3>G043 (2 imágenes)</h3><img src='review/G043.png'>
+<h3>G047 (4 imágenes)</h3><img src='review/G047.png'>
+<h3>G048 (2 imágenes)</h3><img src='review/G048.png'>
+<h3>G049 (3 imágenes)</h3><img src='review/G049.png'>
+<h3>G052 (3 imágenes)</h3><img src='review/G052.png'>
+<h3>G055 (2 imágenes)</h3><img src='review/G055.png'>
+<h3>G057 (2 imágenes)</h3><img src='review/G057.png'>
+<h3>G062 (2 imágenes)</h3><img src='review/G062.png'>
+<h3>G063 (3 imágenes)</h3><img src='review/G063.png'>
+<h3>G066 (2 imágenes)</h3><img src='review/G066.png'>
+<h3>G069 (2 imágenes)</h3><img src='review/G069.png'>
+<h3>G077 (2 imágenes)</h3><img src='review/G077.png'>
+<h3>G081 (2 imágenes)</h3><img src='review/G081.png'>
+<h3>G082 (2 imágenes)</h3><img src='review/G082.png'>
+<h3>G083 (2 imágenes)</h3><img src='review/G083.png'>
+<h3>G087 (3 imágenes)</h3><img src='review/G087.png'>
+<h3>G093 (2 imágenes)</h3><img src='review/G093.png'>
+<h3>G097 (2 imágenes)</h3><img src='review/G097.png'>
+<h3>G103 (2 imágenes)</h3><img src='review/G103.png'>
+<h3>G104 (2 imágenes)</h3><img src='review/G104.png'>
+<h3>G106 (2 imágenes)</h3><img src='review/G106.png'>
+<h3>G107 (2 imágenes)</h3><img src='review/G107.png'>
+<h3>G110 (2 imágenes)</h3><img src='review/G110.png'>
+<h3>G115 (2 imágenes)</h3><img src='review/G115.png'>
+<h3>G117 (2 imágenes)</h3><img src='review/G117.png'>
+<h3>G121 (2 imágenes)</h3><img src='review/G121.png'>
+<h3>G122 (2 imágenes)</h3><img src='review/G122.png'>
+<h3>G123 (3 imágenes)</h3><img src='review/G123.png'>
+<h3>G127 (3 imágenes)</h3><img src='review/G127.png'>
+<h3>G128 (2 imágenes)</h3><img src='review/G128.png'>
+<h3>G138 (2 imágenes)</h3><img src='review/G138.png'>
+<h3>G139 (2 imágenes)</h3><img src='review/G139.png'>
+<h3>G147 (2 imágenes)</h3><img src='review/G147.png'>
+<h3>G152 (2 imágenes)</h3><img src='review/G152.png'>
+<h3>G153 (3 imágenes)</h3><img src='review/G153.png'>
+<h3>G157 (2 imágenes)</h3><img src='review/G157.png'>
+<h3>G159 (2 imágenes)</h3><img src='review/G159.png'>
+<h3>G161 (2 imágenes)</h3><img src='review/G161.png'>
+<h3>G162 (2 imágenes)</h3><img src='review/G162.png'>
+<h3>G163 (2 imágenes)</h3><img src='review/G163.png'>
+<h3>G169 (2 imágenes)</h3><img src='review/G169.png'>
+<h3>G172 (3 imágenes)</h3><img src='review/G172.png'>
+<h3>G185 (2 imágenes)</h3><img src='review/G185.png'>
+<h3>G189 (2 imágenes)</h3><img src='review/G189.png'>
+<h3>G194 (2 imágenes)</h3><img src='review/G194.png'>
+<h3>G196 (2 imágenes)</h3><img src='review/G196.png'>
+<h3>G199 (2 imágenes)</h3><img src='review/G199.png'>
+<h3>G212 (2 imágenes)</h3><img src='review/G212.png'>
+<h3>G214 (2 imágenes)</h3><img src='review/G214.png'>
+<h3>G217 (2 imágenes)</h3><img src='review/G217.png'>
+<h3>G219 (2 imágenes)</h3><img src='review/G219.png'>
+<h3>G221 (2 imágenes)</h3><img src='review/G221.png'>
+<h3>G225 (2 imágenes)</h3><img src='review/G225.png'>
+<h3>G227 (2 imágenes)</h3><img src='review/G227.png'>
+<h3>G254 (2 imágenes)</h3><img src='review/G254.png'>
+<h3>G255 (2 imágenes)</h3><img src='review/G255.png'>
+<h3>G257 (2 imágenes)</h3><img src='review/G257.png'>
+<h3>G265 (2 imágenes)</h3><img src='review/G265.png'>
+<h3>G282 (2 imágenes)</h3><img src='review/G282.png'>
+<h3>G290 (2 imágenes)</h3><img src='review/G290.png'>
+<h3>G292 (3 imágenes)</h3><img src='review/G292.png'>
+<h3>G293 (2 imágenes)</h3><img src='review/G293.png'>
+<h3>G301 (2 imágenes)</h3><img src='review/G301.png'>
+<h3>G311 (2 imágenes)</h3><img src='review/G311.png'>
+<h3>G325 (3 imágenes)</h3><img src='review/G325.png'>
+</body></html>

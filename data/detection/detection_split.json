@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-04",
+  "source": "data/raw/labelstudio_detection",
+  "seed": 42,
+  "ratios": [
+    0.8,
+    0.1,
+    0.1
+  ],
+  "thresholds": {
+    "phash_strong": 6,
+    "phash_variant": 4,
+    "phash_suspect": 20,
+    "orb_same": 25,
+    "orb_review": 10,
+    "camera_window": 50,
+    "min_iou": 0.8
+  },
+  "review_files": {},
+  "split_csv_sha256": "52b099ff5086dcedcbe7f202c209a260c31d49b1bfced9e0a0a3362d2be7733a",
+  "images_used": {
+    "val": 49,
+    "train": 394,
+    "test": 49
+  },
+  "boxes_used": {
+    "val": 55,
+    "train": 458,
+    "test": 55
+  },
+  "exact_duplicates_dropped": 8,
+  "distinct_photos_estimate": 411,
+  "rule_check_eval_images_with_relatives": 0
+}

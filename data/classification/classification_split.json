@@ -1,0 +1,162 @@
+{
+  "seed": 42,
+  "val": 0.2,
+  "test": 0.2,
+  "images_archive": 67302,
+  "images_reviewed": 1362,
+  "reviewed_identical_to_archive": 1352,
+  "photos": 40357,
+  "groups": 33418,
+  "reviewed_eligible_eval": {
+    "angry": 165,
+    "disgust": 97,
+    "fear": 145,
+    "happy": 174,
+    "neutral": 197,
+    "sad": 154,
+    "surprise": 169
+  },
+  "reviewed_with_relatives_to_train": 208,
+  "phash_links": 6931,
+  "generic_linked": 11559,
+  "actions": {
+    "usar": 62340,
+    "excluir_copia_no_revisada_de_evaluacion": 338,
+    "descartar_duplicado_exacto": 958,
+    "excluir_clase_fuera_de_alcance": 3736
+  },
+  "by_source": {
+    "archive|descartar_duplicado_exacto": 958,
+    "archive|excluir_clase_fuera_de_alcance": 3736,
+    "archive|excluir_copia_no_revisada_de_evaluacion": 338,
+    "archive|usar": 62270,
+    "jaffe|usar": 55,
+    "revisada|usar": 15
+  },
+  "counts": {
+    "train": {
+      "angry": 11311,
+      "disgust": 4399,
+      "fear": 5232,
+      "happy": 14280,
+      "neutral": 5760,
+      "sad": 12055,
+      "surprise": 8834
+    },
+    "val": {
+      "angry": 36,
+      "disgust": 24,
+      "fear": 31,
+      "happy": 37,
+      "neutral": 40,
+      "sad": 33,
+      "surprise": 36
+    },
+    "test": {
+      "angry": 37,
+      "disgust": 20,
+      "fear": 30,
+      "happy": 38,
+      "neutral": 40,
+      "sad": 31,
+      "surprise": 36
+    }
+  },
+  "totals": {
+    "train": 61871,
+    "val": 237,
+    "test": 232
+  },
+  "crop_min_side_px": {
+    "happy": {
+      "n": 14349,
+      "mediana": 254,
+      "p10": 82,
+      "menores_48px": 243
+    },
+    "neutral": {
+      "n": 5835,
+      "mediana": 367,
+      "p10": 158,
+      "menores_48px": 1
+    },
+    "angry": {
+      "n": 11371,
+      "mediana": 406,
+      "p10": 70,
+      "menores_48px": 201
+    },
+    "surprise": {
+      "n": 8891,
+      "mediana": 416,
+      "p10": 255,
+      "menores_48px": 13
+    },
+    "fear": {
+      "n": 5283,
+      "mediana": 446,
+      "p10": 298,
+      "menores_48px": 6
+    },
+    "sad": {
+      "n": 12108,
+      "mediana": 382,
+      "p10": 125,
+      "menores_48px": 32
+    },
+    "disgust": {
+      "n": 4432,
+      "mediana": 432,
+      "p10": 324,
+      "menores_48px": 3
+    }
+  },
+  "checks": {
+    "groups_crossing_partitions": 0,
+    "unreviewed_in_val_test": 0,
+    "reviewed_label_conflicts": 0,
+    "group_label_conflicts": 0
+  },
+  "label_changes_by_author": {
+    "contempt->neutral": 52,
+    "sad->neutral": 29,
+    "fear->surprise": 23,
+    "angry->disgust": 22,
+    "surprise->fear": 18,
+    "surprise->neutral": 16,
+    "contempt->happy": 13,
+    "angry->neutral": 12,
+    "happy->neutral": 10,
+    "sad->disgust": 10,
+    "disgust->neutral": 9,
+    "disgust->sad": 8,
+    "neutral->sad": 8,
+    "disgust->angry": 8,
+    "surprise->sad": 7,
+    "sad->angry": 7,
+    "surprise->happy": 6,
+    "fear->disgust": 6,
+    "fear->sad": 6,
+    "sad->fear": 5,
+    "fear->neutral": 5,
+    "happy->surprise": 4,
+    "disgust->fear": 4,
+    "happy->disgust": 4,
+    "fear->angry": 4,
+    "angry->sad": 4,
+    "neutral->angry": 3,
+    "disgust->happy": 3,
+    "happy->fear": 2,
+    "neutral->happy": 2,
+    "surprise->disgust": 2,
+    "neutral->disgust": 2,
+    "neutral->fear": 2,
+    "angry->fear": 2,
+    "contempt->sad": 2,
+    "happy->angry": 1,
+    "sad->happy": 1,
+    "happy->sad": 1,
+    "angry->happy": 1,
+    "neutral->surprise": 1
+  }
+}

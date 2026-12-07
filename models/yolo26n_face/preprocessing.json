@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "model": "detector",
+  "color_mode": "gray3",
+  "conversion": "cv2.COLOR_BGR2GRAY",
+  "channels": 3,
+  "imgsz": 640
+}

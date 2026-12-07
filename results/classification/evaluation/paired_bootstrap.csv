@@ -1,0 +1,5 @@
+a,b,n,diff_macro_f1,ci95_low,ci95_high,p_diff_le_0,different_predictions
+fusion,cnn,232,0.0045,-0.0456,0.0544,0.436,42
+promedio,cnn,232,0.0072,-0.0384,0.0542,0.39,32
+fusion,promedio,232,-0.0027,-0.0391,0.0334,0.548,23
+cnn,mlp+respaldo,232,0.1263,0.0518,0.1997,0.0,100

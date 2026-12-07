@@ -1,0 +1,73 @@
+{
+  "best_epoch": 32,
+  "val": {
+    "n": 237,
+    "accuracy": 0.70042194092827,
+    "macro_f1": 0.6908856854881289,
+    "per_class": {
+      "angry": {
+        "precision": 0.5641025641025641,
+        "recall": 0.6111111111111112,
+        "f1": 0.5866666666666667,
+        "support": 36
+      },
+      "disgust": {
+        "precision": 0.5416666666666666,
+        "recall": 0.5416666666666666,
+        "f1": 0.5416666666666666,
+        "support": 24
+      },
+      "fear": {
+        "precision": 0.6285714285714286,
+        "recall": 0.7096774193548387,
+        "f1": 0.6666666666666666,
+        "support": 31
+      },
+      "happy": {
+        "precision": 0.85,
+        "recall": 0.918918918918919,
+        "f1": 0.8831168831168831,
+        "support": 37
+      },
+      "neutral": {
+        "precision": 0.875,
+        "recall": 0.525,
+        "f1": 0.6562500000000001,
+        "support": 40
+      },
+      "sad": {
+        "precision": 0.625,
+        "recall": 0.7575757575757576,
+        "f1": 0.6849315068493151,
+        "support": 33
+      },
+      "surprise": {
+        "precision": 0.8285714285714286,
+        "recall": 0.8055555555555556,
+        "f1": 0.8169014084507044,
+        "support": 36
+      }
+    }
+  },
+  "train_images": 61871,
+  "train_photos": 37160,
+  "epochs_run": 40,
+  "params": 1165159,
+  "args": {
+    "epochs_cnn": 40,
+    "patience_cnn": 10,
+    "batch_cnn": 128,
+    "lr_cnn": 0.002,
+    "limit": 0,
+    "seed": 42
+  },
+  "env": {
+    "python": "3.12.7",
+    "torch": "2.11.0+cu128",
+    "device": "cuda",
+    "cuda_device": "NVIDIA L4",
+    "threads": 16,
+    "host": "g001"
+  },
+  "minutes": 10.0
+}

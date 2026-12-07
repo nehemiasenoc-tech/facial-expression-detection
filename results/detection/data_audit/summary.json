@@ -1,0 +1,131 @@
+{
+  "source": "data/raw/labelstudio_detection",
+  "seed": 42,
+  "ratios": [
+    0.8,
+    0.1,
+    0.1
+  ],
+  "thresholds": {
+    "phash_strong": 6,
+    "phash_variant": 4,
+    "phash_suspect": 20,
+    "orb_same": 25,
+    "orb_review": 10,
+    "camera_window": 50,
+    "min_iou": 0.8
+  },
+  "decisions_loaded": 0,
+  "images": 500,
+  "boxes": 579,
+  "unreadable_images": 0,
+  "label_errors": 0,
+  "exif_orientation_not_1": 0,
+  "grayscale_images": 350,
+  "small_faces": 1,
+  "image_sizes_top10": [
+    [
+      "640x640",
+      167
+    ],
+    [
+      "2048x1365",
+      38
+    ],
+    [
+      "3024x4032",
+      21
+    ],
+    [
+      "640x426",
+      19
+    ],
+    [
+      "1365x2048",
+      19
+    ],
+    [
+      "275x183",
+      16
+    ],
+    [
+      "640x425",
+      16
+    ],
+    [
+      "224x224",
+      9
+    ],
+    [
+      "8495x5663",
+      8
+    ],
+    [
+      "300x168",
+      5
+    ]
+  ],
+  "auto_links": {
+    "variante:nombre_generico+orb": 34,
+    "variante:mismo_origen": 43,
+    "variante:exacto": 8,
+    "sesion:orb": 18,
+    "variante:orb": 17,
+    "sesion:phash": 1
+  },
+  "effective_links": {
+    "variante": 102,
+    "sesion": 67,
+    "por_confirmar": 51
+  },
+  "review_candidates": {
+    "orb_intermedio+nombre_generico": 15,
+    "orb_intermedio": 36
+  },
+  "camera_series": {
+    "IMG_1024-1128": 8,
+    "IMG_1640-1687": 21,
+    "IMG_2475-2500": 21,
+    "IMG_4132-4145": 2
+  },
+  "camera_series_marked_distinct": [],
+  "distinct_photos_estimate": 411,
+  "rule_check_eval_images_with_relatives": 0,
+  "groups_total": 348,
+  "groups_with_more_than_one_image": 87,
+  "largest_groups": [
+    21,
+    21,
+    8,
+    4,
+    4,
+    4,
+    4,
+    3
+  ],
+  "exact_duplicates_to_drop": 8,
+  "double_annotations_inconsistent": [
+    "anotación doble inconsistente (IoU mín 0.491) con c0a0072e-2_jpeg.rf.28e3f50551c976e2dd3ff5dff5c195fd.jpg"
+  ],
+  "current_split_leaking_groups": 0,
+  "current_split_leaking_images": 0,
+  "groups_per_partition": {
+    "val": 49,
+    "train": 250,
+    "test": 49
+  },
+  "actions": {
+    "usar": 492,
+    "descartar_duplicado_exacto": 8
+  },
+  "proposed_images_used": {
+    "val": 49,
+    "train": 394,
+    "test": 49
+  },
+  "proposed_boxes_used": {
+    "val": 55,
+    "train": 458,
+    "test": 55
+  }
+}

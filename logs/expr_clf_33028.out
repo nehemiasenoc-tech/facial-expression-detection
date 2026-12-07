@@ -1,0 +1,93 @@
+Inicio: Mon Dec  7 10:58:58 AM -05 2026 | Nodo: g001 | Job: 33028 | Etapa: all
+GPU asignada: 0 | CPU: 16
+Mon Dec  7 10:58:59 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 570.124.06             Driver Version: 570.124.06     CUDA Version: 12.8     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA L4                      Off |   00000000:12:00.0 Off |                    0 |
+| N/A   39C    P0             27W /   72W |       1MiB /  23034MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+Python 3.12.7
+Dispositivo: cuda | hilos: 16 | torch 2.11.0+cu128
+[cnn] cargando 61871 train + 237 val en gris 96px ...
+[cnn] cargado en 23 s
+[cnn] época 1/40 | {'epoch': 1, 'train_loss': 1.87235, 'train_acc': 0.24377, 'val_loss': 1.75599, 'val_acc': 0.32489, 'val_macro_f1': 0.29541, 'lr': 0.00036145307359444594, 'seconds': 15.0}
+[cnn] época 2/40 | {'epoch': 2, 'train_loss': 1.57423, 'train_acc': 0.42618, 'val_loss': 1.53386, 'val_acc': 0.40928, 'val_macro_f1': 0.38786, 'lr': 0.0010407793097199488, 'seconds': 14.0}
+[cnn] época 3/40 | {'epoch': 3, 'train_loss': 1.39403, 'train_acc': 0.52904, 'val_loss': 1.5949, 'val_acc': 0.43038, 'val_macro_f1': 0.37375, 'lr': 0.0017196485893538655, 'seconds': 14.0}
+[cnn] época 4/40 | {'epoch': 4, 'train_loss': 1.29614, 'train_acc': 0.58459, 'val_loss': 1.35925, 'val_acc': 0.52743, 'val_macro_f1': 0.49714, 'lr': 0.0019999999837455496, 'seconds': 14.1}
+[cnn] época 5/40 | {'epoch': 5, 'train_loss': 1.22576, 'train_acc': 0.629, 'val_loss': 1.55305, 'val_acc': 0.50211, 'val_macro_f1': 0.42793, 'lr': 0.00199617898277552, 'seconds': 14.1}
+[cnn] época 6/40 | {'epoch': 6, 'train_loss': 1.16978, 'train_acc': 0.66126, 'val_loss': 1.09238, 'val_acc': 0.59916, 'val_macro_f1': 0.58564, 'lr': 0.0019847764886796685, 'seconds': 14.1}
+[cnn] época 7/40 | {'epoch': 7, 'train_loss': 1.13406, 'train_acc': 0.67856, 'val_loss': 1.06013, 'val_acc': 0.64135, 'val_macro_f1': 0.62336, 'lr': 0.0019658792813230784, 'seconds': 14.2}
+[cnn] época 8/40 | {'epoch': 8, 'train_loss': 1.10624, 'train_acc': 0.69464, 'val_loss': 1.17577, 'val_acc': 0.60759, 'val_macro_f1': 0.57412, 'lr': 0.001939631179864179, 'seconds': 14.2}
+[cnn] época 9/40 | {'epoch': 9, 'train_loss': 1.07778, 'train_acc': 0.71213, 'val_loss': 0.94392, 'val_acc': 0.69198, 'val_macro_f1': 0.68001, 'lr': 0.00190623194820411, 'seconds': 14.2}
+[cnn] época 10/40 | {'epoch': 10, 'train_loss': 1.05007, 'train_acc': 0.72742, 'val_loss': 1.03398, 'val_acc': 0.65401, 'val_macro_f1': 0.63509, 'lr': 0.0018659357746628118, 'seconds': 14.3}
+[cnn] época 11/40 | {'epoch': 11, 'train_loss': 1.02371, 'train_acc': 0.73913, 'val_loss': 1.01664, 'val_acc': 0.66245, 'val_macro_f1': 0.64749, 'lr': 0.001819049337452428, 'seconds': 14.3}
+[cnn] época 12/40 | {'epoch': 12, 'train_loss': 1.00481, 'train_acc': 0.75142, 'val_loss': 0.90896, 'val_acc': 0.69198, 'val_macro_f1': 0.67472, 'lr': 0.0017659294706709355, 'seconds': 14.3}
+[cnn] época 13/40 | {'epoch': 13, 'train_loss': 0.98221, 'train_acc': 0.7627, 'val_loss': 0.99222, 'val_acc': 0.64557, 'val_macro_f1': 0.63995, 'lr': 0.001706980448579193, 'seconds': 14.3}
+[cnn] época 14/40 | {'epoch': 14, 'train_loss': 0.96711, 'train_acc': 0.76892, 'val_loss': 1.01351, 'val_acc': 0.64135, 'val_macro_f1': 0.62976, 'lr': 0.001642650908829712, 'seconds': 14.3}
+[cnn] época 15/40 | {'epoch': 15, 'train_loss': 0.94836, 'train_acc': 0.7792, 'val_loss': 0.95401, 'val_acc': 0.6962, 'val_macro_f1': 0.68249, 'lr': 0.0015734304380632235, 'seconds': 14.3}
+[cnn] época 16/40 | {'epoch': 16, 'train_loss': 0.92788, 'train_acc': 0.79176, 'val_loss': 0.94774, 'val_acc': 0.6962, 'val_macro_f1': 0.68855, 'lr': 0.0014998458458587245, 'seconds': 14.3}
+[cnn] época 17/40 | {'epoch': 17, 'train_loss': 0.91176, 'train_acc': 0.79942, 'val_loss': 0.94508, 'val_acc': 0.65401, 'val_macro_f1': 0.64644, 'lr': 0.0014224571553944818, 'seconds': 14.3}
+[cnn] época 18/40 | {'epoch': 18, 'train_loss': 0.88793, 'train_acc': 0.81322, 'val_loss': 0.93742, 'val_acc': 0.68776, 'val_macro_f1': 0.67391, 'lr': 0.0013418533413334975, 'seconds': 14.3}
+[cnn] época 19/40 | {'epoch': 19, 'train_loss': 0.88041, 'train_acc': 0.81749, 'val_loss': 0.93163, 'val_acc': 0.68354, 'val_macro_f1': 0.67672, 'lr': 0.0012586478473706902, 'seconds': 14.3}
+[cnn] época 20/40 | {'epoch': 20, 'train_loss': 0.86038, 'train_acc': 0.82806, 'val_loss': 0.92411, 'val_acc': 0.67089, 'val_macro_f1': 0.65855, 'lr': 0.001173473917555966, 'seconds': 14.3}
+[cnn] época 21/40 | {'epoch': 21, 'train_loss': 0.84596, 'train_acc': 0.83579, 'val_loss': 0.93893, 'val_acc': 0.67511, 'val_macro_f1': 0.66408, 'lr': 0.0010869797769246412, 'seconds': 14.3}
+[cnn] época 22/40 | {'epoch': 22, 'train_loss': 0.8288, 'train_acc': 0.84429, 'val_loss': 0.92315, 'val_acc': 0.70042, 'val_macro_f1': 0.68969, 'lr': 0.0009998236981135103, 'seconds': 14.3}
+[cnn] época 23/40 | {'epoch': 23, 'train_loss': 0.81714, 'train_acc': 0.85045, 'val_loss': 0.89504, 'val_acc': 0.69198, 'val_macro_f1': 0.68207, 'lr': 0.0009126689915086047, 'seconds': 14.3}
+[cnn] época 24/40 | {'epoch': 24, 'train_loss': 0.80458, 'train_acc': 0.85804, 'val_loss': 0.95307, 'val_acc': 0.67089, 'val_macro_f1': 0.66158, 'lr': 0.0008261789570526382, 'seconds': 14.3}
+[cnn] época 25/40 | {'epoch': 25, 'train_loss': 0.79488, 'train_acc': 0.86375, 'val_loss': 0.94466, 'val_acc': 0.68776, 'val_macro_f1': 0.67746, 'lr': 0.000741011836131932, 'seconds': 14.3}
+[cnn] época 26/40 | {'epoch': 26, 'train_loss': 0.78027, 'train_acc': 0.87084, 'val_loss': 0.98025, 'val_acc': 0.68354, 'val_macro_f1': 0.6708, 'lr': 0.0006578158019620059, 'seconds': 14.3}
+[cnn] época 27/40 | {'epoch': 27, 'train_loss': 0.77145, 'train_acc': 0.87678, 'val_loss': 0.94516, 'val_acc': 0.69198, 'val_macro_f1': 0.68325, 'lr': 0.0005772240265980321, 'seconds': 14.3}
+[cnn] época 28/40 | {'epoch': 28, 'train_loss': 0.75956, 'train_acc': 0.882, 'val_loss': 0.95549, 'val_acc': 0.68354, 'val_macro_f1': 0.67254, 'lr': 0.0004998498621131746, 'seconds': 14.3}
+[cnn] época 29/40 | {'epoch': 29, 'train_loss': 0.75073, 'train_acc': 0.88857, 'val_loss': 0.92679, 'val_acc': 0.70042, 'val_macro_f1': 0.68953, 'lr': 0.00042628217261896165, 'seconds': 14.3}
+[cnn] época 30/40 | {'epoch': 30, 'train_loss': 0.74175, 'train_acc': 0.89273, 'val_loss': 0.93448, 'val_acc': 0.69198, 'val_macro_f1': 0.68444, 'lr': 0.0003570808526538297, 'seconds': 14.3}
+[cnn] época 31/40 | {'epoch': 31, 'train_loss': 0.73519, 'train_acc': 0.89543, 'val_loss': 0.9364, 'val_acc': 0.70042, 'val_macro_f1': 0.68933, 'lr': 0.0002927725660476116, 'seconds': 14.3}
+[cnn] época 32/40 | {'epoch': 32, 'train_loss': 0.72789, 'train_acc': 0.89989, 'val_loss': 0.94346, 'val_acc': 0.70042, 'val_macro_f1': 0.69089, 'lr': 0.00023384673769178714, 'seconds': 14.3}
+[cnn] época 33/40 | {'epoch': 33, 'train_loss': 0.72374, 'train_acc': 0.90107, 'val_loss': 0.94429, 'val_acc': 0.6962, 'val_macro_f1': 0.68545, 'lr': 0.00018075182872053156, 'seconds': 14.3}
+[cnn] época 34/40 | {'epoch': 34, 'train_loss': 0.7205, 'train_acc': 0.90485, 'val_loss': 0.93244, 'val_acc': 0.69198, 'val_macro_f1': 0.67845, 'lr': 0.00013389192345069845, 'seconds': 14.3}
+[cnn] época 35/40 | {'epoch': 35, 'train_loss': 0.71426, 'train_acc': 0.90792, 'val_loss': 0.93956, 'val_acc': 0.68776, 'val_macro_f1': 0.67651, 'lr': 9.36236540561762e-05, 'seconds': 14.3}
+[cnn] época 36/40 | {'epoch': 36, 'train_loss': 0.71304, 'train_acc': 0.90858, 'val_loss': 0.93755, 'val_acc': 0.70042, 'val_macro_f1': 0.68871, 'lr': 6.0253486381702736e-05, 'seconds': 14.3}
+[cnn] época 37/40 | {'epoch': 37, 'train_loss': 0.70996, 'train_acc': 0.90984, 'val_loss': 0.93979, 'val_acc': 0.69198, 'val_macro_f1': 0.68085, 'lr': 3.403538755273869e-05, 'seconds': 14.3}
+[cnn] época 38/40 | {'epoch': 38, 'train_loss': 0.70798, 'train_acc': 0.9123, 'val_loss': 0.93969, 'val_acc': 0.6962, 'val_macro_f1': 0.68469, 'lr': 1.5168893132293828e-05, 'seconds': 14.3}
+[cnn] época 39/40 | {'epoch': 39, 'train_loss': 0.70654, 'train_acc': 0.91172, 'val_loss': 0.94843, 'val_acc': 0.6962, 'val_macro_f1': 0.68469, 'lr': 3.7975885348082363e-06, 'seconds': 14.3}
+[cnn] época 40/40 | {'epoch': 40, 'train_loss': 0.70716, 'train_acc': 0.91007, 'val_loss': 0.94447, 'val_acc': 0.6962, 'val_macro_f1': 0.68469, 'lr': 8.016254450271244e-09, 'seconds': 14.3}
+[cnn] listo: mejor época 32, val F1 macro 0.6909
+[mlp] train 883 | val 233 (con puntos)
+[mlp] blendshapes semilla 42: val F1 macro 0.5775 (época 34)
+[mlp] blendshapes semilla 43: val F1 macro 0.5904 (época 66)
+[mlp] blendshapes semilla 44: val F1 macro 0.5973 (época 61)
+[mlp] landmarks   semilla 42: val F1 macro 0.6224 (época 146)
+[mlp] landmarks   semilla 43: val F1 macro 0.6205 (época 118)
+[mlp] landmarks   semilla 44: val F1 macro 0.5994 (época 58)
+[mlp] both        semilla 42: val F1 macro 0.6105 (época 52)
+[mlp] both        semilla 43: val F1 macro 0.6345 (época 65)
+[mlp] both        semilla 44: val F1 macro 0.6110 (época 34)
+[mlp] elegido: both | val F1 macro 0.6345
+[fusion] CNN en revisadas: train acc 0.899 | val acc 0.700
+[fusion] aprendida: val F1 macro 0.7522 | promedio ponderado (alpha CNN=0.5): 0.7488
+partición variante         n exactitud  F1 macro  IC95 F1 (test)
+val       cnn            237    0.7004    0.6909  
+val       mlp            233    0.6481    0.6345  
+val       mlp+respaldo   237    0.6456    0.6327  
+val       fusion         237    0.7553    0.7473  
+val       promedio       237    0.7511    0.7444  
+test      cnn            232    0.7672    0.7557  [0.7, 0.8079]
+test      mlp            230    0.6391    0.6307  [0.5609, 0.6916]
+test      mlp+respaldo   232    0.6379    0.6294  [0.5659, 0.6875]
+test      fusion         232    0.7716    0.7601  [0.7007, 0.8114]
+test      promedio       232    0.7716    0.7628  [0.7082, 0.8129]
+Resultados en: ~/facial_expression_project/results/classification/evaluation
+Fin: Mon Dec  7 11:09:57 AM -05 2026

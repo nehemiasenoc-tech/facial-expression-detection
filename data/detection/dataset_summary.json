@@ -1,0 +1,82 @@
+{
+  "created": "2026-12-04",
+  "source": "data/raw/labelstudio_detection",
+  "split_file": "DetectionEmotions_Plantilla/Code/detection_pipeline/data/splits/detection_split.csv (borrador)",
+  "split_sha256": "52b099ff5086dcedcbe7f202c209a260c31d49b1bfced9e0a0a3362d2be7733a",
+  "color_mode": "gray3",
+  "max_side": 1280,
+  "jpeg_quality": 95,
+  "images": 492,
+  "boxes": 567,
+  "split": {
+    "train": 394,
+    "val": 49,
+    "test": 49
+  },
+  "boxes_per_split": {
+    "train": 458,
+    "val": 55,
+    "test": 54
+  },
+  "excluded": [
+    {
+      "image": "7a33cfca-baby-tears-small-child-sad-47090_jpeg.rf.756614f7680d05159935b27617805368.jpg",
+      "action": "descartar_duplicado_exacto",
+      "exact_dup_of": "77952107-baby-tears-small-child-sad-47090_jpeg.rf.9b623b5c70d8236156a41449bfcb12d8.jpg"
+    },
+    {
+      "image": "8254ed6e-2Q__-3-_face_png.rf.15c0b2dd1343ef839eea63dc73768ee0.jpg",
+      "action": "descartar_duplicado_exacto",
+      "exact_dup_of": "02d255e0-2Q__-3-_face_png.rf.92d3c90ddde04cab57a69858b6f08367.jpg"
+    },
+    {
+      "image": "90a88b5c-engin-akyurt-SsUsMe34yUQ-unsplash_jpg.rf.520fbdbfa5e62c8f83e956bd1106fc38.jpg",
+      "action": "descartar_duplicado_exacto",
+      "exact_dup_of": "57cc9145-engin-akyurt-SsUsMe34yUQ-unsplash_jpg.rf.0ea35a7b73ce22817feeda070ff83482.jpg"
+    },
+    {
+      "image": "c0a0072e-2_jpeg.rf.28e3f50551c976e2dd3ff5dff5c195fd.jpg",
+      "action": "descartar_duplicado_exacto",
+      "exact_dup_of": "05653e2a-2_jpeg.rf.4eb9130158d76f348c3c480d90defb19.jpg"
+    },
+    {
+      "image": "c7ffada8-3_jpeg.rf.51b1b1b4b459822a5003bc54e9d95579.jpg",
+      "action": "descartar_duplicado_exacto",
+      "exact_dup_of": "bcaa4320-3_jpeg.rf.58515b68491d329c0d3bafa1bc892109.jpg"
+    },
+    {
+      "image": "d1b36fef-pexels-photo-6383187_jpeg.rf.14138e76551e52e9170dd4d7cab25333.jpg",
+      "action": "descartar_duplicado_exacto",
+      "exact_dup_of": "11bdcb58-pexels-photo-6383187_jpeg.rf.6b20a182b28b0ac07596a3989254216b.jpg"
+    },
+    {
+      "image": "e27d829a-bearded-man-denim-shirt-pink-bowtie_jpg.rf.ee22af8aa84f1693a9eb19519cffe9bf.jpg",
+      "action": "descartar_duplicado_exacto",
+      "exact_dup_of": "b0ded93d-bearded-man-denim-shirt-pink-bowtie_jpg.rf.9c15f4776a209f7c0fe58a4b903d657c.jpg"
+    },
+    {
+      "image": "f2aff0fb-pexels-photo-13655469_jpeg.rf.b61412ce5ece57b00bc8f1e9fc679c5e.jpg",
+      "action": "descartar_duplicado_exacto",
+      "exact_dup_of": "414624bd-pexels-photo-13655469_jpeg.rf.85640f80408c3c0d8ec0225eab2ffa80.jpg"
+    }
+  ],
+  "label_review": [
+    "05653e2a-2_jpeg.rf.4eb9130158d76f348c3c480d90defb19.jpg"
+  ],
+  "classes": {
+    "0": "face"
+  },
+  "versions": {
+    "python": "3.12.14",
+    "opencv": "5.1.0",
+    "numpy": "2.5.5"
+  },
+  "note": "Dataset generado en el borrador con audit_duplicates.py + prepare_dataset.py y copiado aquí. Imágenes en escala de grises (gray3); solo se eliminaron 8 duplicados exactos; las imágenes con parientes están en train y val/test no tienen parientes.",
+  "label_fixes": [
+    {
+      "date": "2026-12-05",
+      "label": "3c9a2948-30_jpeg.rf.874714d360dddd6645a6a7c5361efeca.txt",
+      "fix": "eliminada caja accidental de 11x3 px (también corregida en Label Studio)"
+    }
+  ]
+}

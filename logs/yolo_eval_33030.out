@@ -1,0 +1,26 @@
+Inicio: Mon Dec  7 10:58:58 AM -05 2026 | Nodo: g001 | Job: 33030
+Ultralytics 8.4.227 🚀 Python-3.12.7 torch-2.11.0+cu128 CPU (INTEL XEON GOLD 6544Y)
+YOLO11n summary (fused): 100 layers, 2,582,347 parameters, 0 gradients, 6.4 GFLOPs
+WARNING ⚠️ [34m[1mval: [0mSlow image access detected (ping: 0.0±0.0 ms, read: 14.9±15.4 MB/s, size: 56.2 KB). Use local storage instead of remote/mounted storage for better performance. See https://docs.ultralytics.com/guides/model-training-tips
+[K[34m[1mval: [0mScanning ~/facial_expression_project/data/detection/labels/test... 15 images, 0 backgrounds, 0 corrupt: 30% ━━━╸──────── 15/49 40.3it/s 0.1s<0.8s[K[34m[1mval: [0mScanning ~/facial_expression_project/data/detection/labels/test... 49 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 49/49 278.4it/s 0.2s
+[34m[1mval: [0mNew cache created: ~/facial_expression_project/data/detection/labels/test.cache
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 25% ━━━───────── 1/4 1.2s/it 0.4s<3.5s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 50% ━━━━━━────── 2/4 1.4it/s 0.7s<1.4s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 75% ━━━━━━━━━─── 3/4 1.9it/s 1.1s<0.5s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 4/4 3.4it/s 1.2s
+                   all         49         54      0.967      0.944      0.956      0.726
+Speed: 0.4ms preprocess, 14.4ms inference, 0.0ms loss, 0.4ms postprocess per image
+Results saved to [1m~/facial_expression_project/results/detection/evaluation/test_corrected[0m
+{
+  "metrics/precision(B)": 0.9671,
+  "metrics/recall(B)": 0.9444,
+  "metrics/mAP50(B)": 0.9564,
+  "metrics/mAP50-95(B)": 0.7255,
+  "fitness": 0.7255,
+  "speed_ms": {
+    "preprocess": 0.44,
+    "inference": 14.41,
+    "loss": 0.0,
+    "postprocess": 0.38
+  },
+  "arch": "yolo11n",
+  "device": "cpu"
+}
+Fin: Mon Dec  7 10:59:21 AM -05 2026

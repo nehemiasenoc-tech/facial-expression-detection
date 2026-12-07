@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "model": "clasificación (CNN y MediaPipe Face Landmarker -> MLP)",
+  "classes": [
+    "angry",
+    "disgust",
+    "fear",
+    "happy",
+    "neutral",
+    "sad",
+    "surprise"
+  ],
+  "source_color": "BGR original (se recorta antes de cualquier conversión de color)",
+  "crop": {
+    "function": "app/services/preprocessing.py: crop_face_yolo / crop_face_xyxy",
+    "shape": "cuadrado centrado en la caja del rostro",
+    "margin": 0.15,
+    "side": "max(ancho_caja, alto_caja) * (1 + 2 * margin)",
+    "outside_image": "cv2.copyMakeBorder BORDER_REPLICATE",
+    "no_box": "imagen completa llevada a cuadrado con BORDER_REPLICATE, sin margen"
+  },
+  "resize": {
+    "size": 224,
+    "interpolation": "INTER_AREA al reducir, INTER_CUBIC al ampliar"
+  },
+  "storage": {
+    "format": "jpg",
+    "quality": 95
+  }
+}

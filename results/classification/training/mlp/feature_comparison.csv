@@ -1,0 +1,4 @@
+features,dim,val_macro_f1_mean,val_macro_f1_std,val_macro_f1_best
+blendshapes,52,0.5884,0.0082,0.5973
+landmarks,1434,0.6141,0.0104,0.6224
+both,1486,0.6186,0.0112,0.6345

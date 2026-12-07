@@ -1,0 +1,90 @@
+{
+  "val": {
+    "n": 233,
+    "accuracy": 0.759656652360515,
+    "macro_f1": 0.752205042320608,
+    "per_class": {
+      "angry": {
+        "precision": 0.8148148148148148,
+        "recall": 0.6470588235294118,
+        "f1": 0.7213114754098361,
+        "support": 34
+      },
+      "disgust": {
+        "precision": 0.6521739130434783,
+        "recall": 0.6521739130434783,
+        "f1": 0.6521739130434783,
+        "support": 23
+      },
+      "fear": {
+        "precision": 0.7241379310344828,
+        "recall": 0.6774193548387096,
+        "f1": 0.7,
+        "support": 31
+      },
+      "happy": {
+        "precision": 0.8717948717948718,
+        "recall": 0.9444444444444444,
+        "f1": 0.9066666666666667,
+        "support": 36
+      },
+      "neutral": {
+        "precision": 0.7435897435897436,
+        "recall": 0.725,
+        "f1": 0.7341772151898733,
+        "support": 40
+      },
+      "sad": {
+        "precision": 0.627906976744186,
+        "recall": 0.8181818181818182,
+        "f1": 0.7105263157894738,
+        "support": 33
+      },
+      "surprise": {
+        "precision": 0.8787878787878788,
+        "recall": 0.8055555555555556,
+        "f1": 0.8405797101449276,
+        "support": 36
+      }
+    }
+  },
+  "best_epoch": 57,
+  "late_fusion_alpha_cnn": 0.5,
+  "late_fusion_val_macro_f1": 0.7488,
+  "late_fusion_curve": {
+    "0.0": 0.6345,
+    "0.05": 0.6415,
+    "0.1": 0.6354,
+    "0.15": 0.6528,
+    "0.2": 0.6659,
+    "0.25": 0.6773,
+    "0.3": 0.7147,
+    "0.35": 0.7227,
+    "0.4": 0.7242,
+    "0.45": 0.7323,
+    "0.5": 0.7488,
+    "0.55": 0.7399,
+    "0.6": 0.7256,
+    "0.65": 0.7152,
+    "0.7": 0.7018,
+    "0.75": 0.6974,
+    "0.8": 0.6928,
+    "0.85": 0.6887,
+    "0.9": 0.6846,
+    "0.95": 0.6892,
+    "1.0": 0.6941
+  },
+  "cnn_on_reviewed_train_accuracy": 0.8992161254199328,
+  "cnn_on_val_accuracy": 0.70042194092827,
+  "note": "Si la exactitud de la CNN en el train revisado es mucho mayor que en val, la fusión puede confiar de más en la CNN (la CNN vio esas imágenes al entrenar).",
+  "train_samples": 883,
+  "val_samples": 233,
+  "env": {
+    "python": "3.12.7",
+    "torch": "2.11.0+cu128",
+    "device": "cuda",
+    "cuda_device": "NVIDIA L4",
+    "threads": 16,
+    "host": "g001"
+  }
+}

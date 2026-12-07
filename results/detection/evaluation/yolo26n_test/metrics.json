@@ -1,0 +1,15 @@
+{
+  "metrics/precision(B)": 0.9786,
+  "metrics/recall(B)": 0.9444,
+  "metrics/mAP50(B)": 0.954,
+  "metrics/mAP50-95(B)": 0.7207,
+  "fitness": 0.7207,
+  "speed_ms": {
+    "preprocess": 0.37,
+    "inference": 5.15,
+    "loss": 0.0,
+    "postprocess": 0.4
+  },
+  "arch": "yolo26n",
+  "device": "0"
+}

@@ -1,0 +1,32 @@
+# Entornos y cachés
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.cache
+.claude/
+*.log
+.DS_Store
+
+# Configuración local y secretos
+.env
+.vscode/
+
+# ---------------------------------------------------------------- datos
+# Se versionan las etiquetas y los archivos pequeños que documentan cómo se armaron
+# los datos (manifest, división, preprocessing). Las imágenes no van a Git.
+data/raw/labelstudio_detection/images/*
+!data/raw/labelstudio_detection/images/.gitkeep
+data/detection/images/
+data/classification/train/
+data/classification/val/
+data/classification/test/
+data/classification/.tmp_crops/
+data/landmarks/landmarks.npz
+
+# ---------------------------------------------------------------- modelos y resultados
+# Se versionan los pesos finales de models/ y las métricas y gráficas de results/.
+results/**/weights/last.pt
+results/detection/data_audit/review/
+results/classification/training/*/last.pt
