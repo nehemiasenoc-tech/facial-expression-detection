@@ -14,8 +14,8 @@ Salidas: results/classification/data_audit/mediapipe_margin.{csv,json}
 
 Uso, desde la raíz del proyecto (rutas de ejemplo de la laptop del autor):
     python scripts/check_mediapipe_margin.py \
-        --archive "../DetectionEmotions_Plantilla/Code/Data/Recolectada/archive/8 Facial Expressions you need" \
-        --reviewed ../DetectionEmotions_Plantilla/Code/Data/Clean/Masck_separated
+        --archive "data/raw/archive/8 Facial Expressions you need" \
+        --reviewed data/raw/Masck_separated
 """
 
 from __future__ import annotations

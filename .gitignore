@@ -30,3 +30,9 @@ data/landmarks/landmarks.npz
 results/**/weights/last.pt
 results/detection/data_audit/review/
 results/classification/training/*/last.pt
+
+# ---------------------------------------------------------------- archivos personales (no se publican)
+entregables/
+data/raw/*.zip
+data/raw/archive/
+data/raw/Masck_separated/
